@@ -573,7 +573,12 @@ install_rust() {
         rustup update
         print_success "Rust installed successfully"
     fi
-    
+
+### RUST EXP
+    print_step "Setting Default Rust 1.97.0"
+    rustup default 1.97.0
+### RUST EXP end
+
     print_info "Rust version:"
     echo -e "${GREEN}$(rustc --version)${NC}"
     
