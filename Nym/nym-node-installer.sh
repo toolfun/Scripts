@@ -575,8 +575,8 @@ install_rust() {
     fi
 
 ### RUST EXP
-    print_step "Setting Default Rust 1.97.0"
-    rustup default 1.97.0
+    print_step "Setting Default Rust 1.98.1"
+    rustup default 1.98.1
 ### RUST EXP end
 
     print_info "Rust version:"
